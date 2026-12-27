@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>هفته‌نگار — پیگیری عادت‌های هفتگی</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="brand-text">
+          <h1>هفته‌نگار</h1>
+          <p>پیگیری عادت‌های هفتگی</p>
+        </div>
+      </div>
+      <div class="week-chip" id="weekChip">هفته جاری</div>
+    </header>
+
+    <section class="stats" aria-label="خلاصه هفته">
+      <article class="stat-card stat-primary">
+        <div class="stat-head">
+          <span class="stat-icon">◔</span>
+          <span>پیشرفت هفته</span>
+        </div>
+        <div class="stat-value" id="weekPercent">۰٪</div>
+        <div class="stat-sub" id="weekBreakdown">۰ از ۰ تیک</div>
+        <div class="progress-track">
+          <div class="progress-fill" id="weekProgressFill"></div>
+        </div>
+      </article>
+
+      <article class="stat-card">
+        <div class="stat-head">
+          <span class="stat-icon">◎</span>
+          <span>بهترین زنجیره</span>
+        </div>
+        <div class="stat-value" id="bestStreak">۰</div>
+        <div class="stat-sub">روز پیوستهٔ تمرین</div>
+      </article>
+
+      <article class="stat-card stat-today">
+        <div class="stat-head">
+          <span class="stat-icon">✦</span>
+          <span>تیک‌های امروز</span>
+        </div>
+        <div class="stat-value" id="todayTicks">۰ / ۰</div>
+        <div class="stat-sub" id="todayLabel">امروز</div>
+      </article>
+    </section>
+
+    <form class="add-form" id="addForm" novalidate>
+      <input type="text" id="habitInput" class="habit-input" placeholder="عادت تازه؛ مثلاً ۳۰ دقیقه مطالعه" autocomplete="off">
+      <button type="submit" class="btn-add" id="addBtn">+ افزودن</button>
+      <p class="form-error" id="formError" hidden></p>
+    </form>
+
+    <main class="board" id="board"></main>
+
+    <p class="empty-state" id="emptyState" hidden>هنوز عادتی نداری. اولین عادت این هفته را اضافه کن.</p>
+
+    <footer class="board-footer">
+      <button type="button" class="btn-reset" id="resetBtn">ریست هفته</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
